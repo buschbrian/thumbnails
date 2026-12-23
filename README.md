@@ -13,6 +13,7 @@ This repo holds images only.
 | `CIP-thumbnail-2024.png` | Capital Improvement Projects |
 | `SWUF-thumbnail-2024.png` | Stormwater Utility Fee Projects |
 | `swufstorymapthumb.png` | Stormwater Utility Fee Projects (earlier version) |
+| `canyonatlas-thumbnail-2026.png` | Mill Creek Canyon Atlas |
 | `digitalequity-thumbnail-2025.png` | Digital Equity Story Map |
 | `pavementpresexp-thumbnail-2024.png` | Pavement Preservation Experience |
 | `planning-thumbnail-2024.png` | Planning and Zoning Experience |
